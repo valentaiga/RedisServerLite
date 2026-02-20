@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedisServerLite.Engine", "RedisServerLite.Engine\RedisServerLite.Engine.csproj", "{142F0300-C132-4D56-AB3E-A2C3D5BD4475}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedisServerLite.Tests", "RedisServerLite.Tests\RedisServerLite.Tests.csproj", "{A31021BC-1543-416D-A651-A2FDB36BEF24}"
+EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedisServerLite.Server", "RedisServerLite.Server\RedisServerLite.Server.csproj", "{FDB9AABF-BA3B-4536-B641-63FF98ABA3F1}"
 EndProject
 Global
@@ -14,6 +16,10 @@ Global
 		{142F0300-C132-4D56-AB3E-A2C3D5BD4475}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{142F0300-C132-4D56-AB3E-A2C3D5BD4475}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{142F0300-C132-4D56-AB3E-A2C3D5BD4475}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A31021BC-1543-416D-A651-A2FDB36BEF24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A31021BC-1543-416D-A651-A2FDB36BEF24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A31021BC-1543-416D-A651-A2FDB36BEF24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A31021BC-1543-416D-A651-A2FDB36BEF24}.Release|Any CPU.Build.0 = Release|Any CPU
 		{FDB9AABF-BA3B-4536-B641-63FF98ABA3F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{FDB9AABF-BA3B-4536-B641-63FF98ABA3F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{FDB9AABF-BA3B-4536-B641-63FF98ABA3F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
